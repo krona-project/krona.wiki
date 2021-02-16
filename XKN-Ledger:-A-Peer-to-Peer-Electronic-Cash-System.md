@@ -1,4 +1,3 @@
-# XKN Ledger: A Peer-to-Peer Electronic Cash System
 
 ## Introduction
 The XKN Ledger is a slightly different take on Satoshi's brilliant Bitcoin white paper, sharing the same principles and ideology as BTC: a decentralized Peer-to-Peer cash system; but running on a state-of-the-art consensus algorithm that allows for near instant transaction settlement time. The project is meant to be completely decentralized in its development and on-chain governance, with no ICO fund raising or pre-mined coins.
@@ -104,6 +103,9 @@ In addition, I'm expecting some feedbacks in regards to XKN Ledger technical, ec
 
 ## Links
 XKN Ledger website: https://xknl.org
+
 GitHub: https://github.com/krona-project/krona
+
 Reddit: https://reddit.com/r/XKNLedger
+
 Twitter: https://twitter.com/XKNLedger
